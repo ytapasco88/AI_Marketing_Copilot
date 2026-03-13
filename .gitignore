@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environments
+.env
+.venv
+conda_env/
+ai_marketing_copilot/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Data
+data/*.png
+
+# OS
+.DS_Store
